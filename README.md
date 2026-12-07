@@ -1,88 +1,57 @@
-<div align="center">
-<img src="assets/marcos-banner.svg" alt="Marcos / SayNoob_TYT — Sites, dashboards e projetos digitais" width="100%">
+# Olá, eu sou Say 👋
 
-# Oi, eu sou o Marcos
+Desenvolvo interfaces web e exploro projetos Android, com atenção a clareza, adaptação ao celular e transparência sobre o que é demonstração.
 
-**Sites personalizados · Dashboards · Interfaces de gestão**
+**[Ver projetos selecionados](#projetos-em-destaque) · [Todos os repositórios públicos](https://github.com/in3zalo-gk?tab=repositories)**
 
-Também conhecido como **SayNoob_TYT**, criador da TYT Studios.
+## Sobre
 
-[Explorar meu portfólio](https://in3zalo-gk.github.io/marcos-portfolio/) · [Conhecer os repositórios](https://github.com/in3zalo-gk?tab=repositories)
-</div>
+Meu GitHub reúne projetos independentes, estudos e protótipos. Gosto de transformar ideias em interfaces que possam ser exploradas — de dashboards e ferramentas de design a experimentos para Android.
 
+## Projetos em destaque
 
-Meu calendário de contribuições vira uma animação: a cobrinha percorre os quadrados da minha atividade real no GitHub.
+### [Material You Starter Kit](https://github.com/in3zalo-gk/material-you-starter-kit)
+Kit open source para explorar Material 3 na web e no Android. Inclui laboratório de temas e tokens CSS, catálogo interativo de componentes web e exemplos com Kotlin e Jetpack Compose.
+
+**[Abrir demonstração web](https://in3zalo-gk.github.io/material-you-starter-kit/) · [Ver código e documentação](https://github.com/in3zalo-gk/material-you-starter-kit)**
+
+### [Aether Agent](https://github.com/in3zalo-gk/aether-agent)
+Agente pessoal BYOK com interface web responsiva, modos de uso em nuvem e local e um aplicativo Android separado. O projeto combina React, Tailwind CSS e serviços Cloudflare; o README documenta arquitetura, testes e limitações.
+
+**[Abrir aplicação](https://aether-secure.pages.dev) · [Ver código](https://github.com/in3zalo-gk/aether-agent)**
+
+### Demonstrações de interfaces web
+
+- **[Atlas — dashboard financeiro](https://in3zalo-gk.github.io/atlas-dashboard/)** · [código](https://github.com/in3zalo-gk/atlas-dashboard): filtros por período, indicadores, busca e exportação CSV.
+- **[Fluxo — painel de pedidos](https://in3zalo-gk.github.io/fluxo-painel/)** · [código](https://github.com/in3zalo-gk/fluxo-painel): criação de pedidos de exemplo, filtros e atualização de status.
+- **[Órbita — workspace de tarefas](https://in3zalo-gk.github.io/orbita-saas/)** · [código](https://github.com/in3zalo-gk/orbita-saas): conceito de SaaS com landing page e tarefas interativas.
+- **[Zyon — conceito independente](https://zyon-conceito-demo.pages.dev/)**: vitrine, agendamento e painel simulados, sem vínculo ou aprovação da empresa.
+- **[Portfólio web](https://in3zalo-gk.github.io/marcos-portfolio/)** · [código](https://github.com/in3zalo-gk/marcos-portfolio): apresentação responsiva e coleção de demonstrações interativas.
+
+> As demonstrações Atlas, Fluxo e Órbita usam dados fictícios e não processam operações reais. Consulte cada projeto para conhecer o escopo e as limitações.
+
+## Experimentos Android
+
+- **[IconBro](https://github.com/in3zalo-gk/IconBro)** — fork comunitário não oficial do Iconify, com suporte experimental ao Android 14. Consulte o repositório para créditos, compatibilidade e estado de validação.
+- **[MotoG24 QuickSettings](https://github.com/in3zalo-gk/MotoG24-QuickSettings)** — protótipo reversível de Xposed para ajustar a aparência dos tiles de Configurações Rápidas; compatibilidade no aparelho ainda não foi confirmada.
+
+<details>
+<summary><strong>Atividade no GitHub</strong></summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/in3zalo-gk/in3zalo-gk/main/assets/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/in3zalo-gk/in3zalo-gk/main/assets/github-snake.svg">
-  <img alt="Animação de uma cobrinha percorrendo meu gráfico real de contribuições" src="https://raw.githubusercontent.com/in3zalo-gk/in3zalo-gk/main/assets/github-snake.svg" width="100%">
+  <img alt="Animação de uma cobrinha percorrendo meu gráfico de contribuições no GitHub" src="https://raw.githubusercontent.com/in3zalo-gk/in3zalo-gk/main/assets/github-snake.svg" width="100%">
 </picture>
 
-**[Ver animação ampliada](https://raw.githubusercontent.com/in3zalo-gk/in3zalo-gk/main/assets/github-snake-dark.svg)** · [Como é gerada: Platane/snk](https://github.com/Platane/snk) · [Minha automação](.github/workflows/snake.yml)
-
-> Aqui ela é uma animação SVG, não um jogo controlável. Atualizada diariamente, com versões clara e escura do mesmo calendário.
-
-<details>
-<summary><strong>Referência visual: como funciona</strong></summary>
-
-<img src="assets/snake-guide.svg" alt="Ilustração explicativa da cobrinha percorrendo quadrados. Não representa contribuições reais." width="100%">
-
-Ilustração do conceito. Os dados reais aparecem somente na animação acima.
+Animação SVG gerada a partir da atividade no GitHub, não um jogo. [Automação](.github/workflows/snake.yml) · [Platane/snk](https://github.com/Platane/snk)
 
 </details>
 
-## O que estou construindo
+## Tecnologias presentes nos projetos
 
-Crio demonstrações de sites e interfaces para pequenos negócios, com foco em navegação clara, personalização e uso no celular. Também exploro Android, Roblox e Minecraft Bedrock.
-
-Este perfil reúne projetos de estudo, experimentos e conceitos comerciais. As demonstrações abaixo **não representam clientes contratados ou resultados comerciais comprovados**.
-
-## Foco atual: Material You Starter Kit
-
-Estou desenvolvendo o **[Material You Starter Kit](https://github.com/in3zalo-gk/material-you-starter-kit)**, um kit open source com tokens CSS, demo web e exemplo Android em Kotlin e Jetpack Compose. Um espaço para explorar interfaces personalizáveis inspiradas em Material 3.
-
-Projeto independente, em estágio inicial e sem vínculo com a Google.
-
-<details>
-<summary><strong>Referência visual: Material You Starter Kit</strong></summary>
-
-<img src="https://raw.githubusercontent.com/in3zalo-gk/material-you-starter-kit/main/assets/web-preview.png" alt="Prévia da interface web do Material You Starter Kit" width="100%">
-
-[Explorar a demonstração](https://in3zalo-gk.github.io/material-you-starter-kit/)
-
-</details>
-
-## Projetos web para explorar
-
-| Projeto | O que você pode testar | Links |
-|---|---|---|
-| **Atlas** | Dashboard financeiro, períodos, busca e exportação CSV | [Abrir demo](https://in3zalo-gk.github.io/atlas-dashboard/) · [Código](https://github.com/in3zalo-gk/atlas-dashboard) |
-| **Fluxo** | Painel de pedidos, criação e atualização de status | [Abrir demo](https://in3zalo-gk.github.io/fluxo-painel/) · [Código](https://github.com/in3zalo-gk/fluxo-painel) |
-| **Órbita** | Conceito SaaS com landing e workspace de tarefas | [Abrir demo](https://in3zalo-gk.github.io/orbita-saas/) · [Código](https://github.com/in3zalo-gk/orbita-saas) |
-| **Portfólio** | Apresentação, filtros, temas e projetos interativos | [Abrir site](https://in3zalo-gk.github.io/marcos-portfolio/) · [Código](https://github.com/in3zalo-gk/marcos-portfolio) |
-| **Zyon / conceito independente** | Vitrine, agendamento e painel simulados | [Abrir demo](https://zyon-conceito-demo.pages.dev/) |
-
-> Dados e valores fictícios. Sem autenticação, pagamentos, agendamentos ou envio de pedidos reais. Os protótipos estáticos não substituem um sistema de produção. O conceito Zyon não possui vínculo ou aprovação da empresa.
-
-## Outros caminhos que exploro
-
-- **[IconBro](https://github.com/in3zalo-gk/IconBro):** fork comunitário não oficial do Iconify; suporte experimental ao Android 14. Créditos e limitações no projeto.
-- **[MotoG24 QuickSettings](https://github.com/in3zalo-gk/MotoG24-QuickSettings):** protótipo reversível Xposed para tiles de configurações rápidas.
-- **[LeviVision](https://github.com/in3zalo-gk/LeviVision):** projeto para LeviLaunchroid com compatibilidade antiga; desatualizado.
-- **[NewbX DarkManager](https://github.com/in3zalo-gk/NewbX-DarkManager):** shader experimental; desatualizado e incompatível com 1.26.52+.
-
-## Como gosto de criar
-
-- **Identidade própria:** cores, tipografia e componentes que combinem com cada projeto.
-- **Celular primeiro:** navegação direta e layouts que se adaptem à tela.
-- **Interfaces úteis:** vitrines, dashboards e painéis com informações bem organizadas.
-- **Transparência:** demonstrações identificadas e limitações documentadas.
-
-## Tecnologias nos projetos
-
-`HTML` · `CSS` · `JavaScript` · `Kotlin` · `Java` · `C++` · `Python`
-
+`HTML` · `CSS` · `JavaScript` · `React` · `Kotlin` · `Java` · `Python` · `C++`
 
 ---
-<sub>Marcos / SayNoob_TYT · TYT Studios · Portfólio em construção</sub>
+
+Say / SayNoob_TYT · Projetos independentes e demonstrações em evolução.
